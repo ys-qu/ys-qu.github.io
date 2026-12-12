@@ -51,3 +51,213 @@ $max-content-width: {{ site.max_width }};
   color: #777;
   text-align: right;
 }
+
+// Typography: Inter at regular weight instead of the theme's Roboto Light
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 400;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: inherit;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+h4, h5, h6 {
+  font-weight: 600;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+.post-title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+}
+
+.publications ol.bibliography li .title {
+  font-weight: 600;
+}
+
+// About page: name and contact details next to the photo
+.about-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2.5rem;
+  margin: 0.5rem 0 1.75rem;
+
+  .post-header {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin-bottom: 0;
+  }
+
+  .post-title {
+    font-size: 2.5rem;
+    line-height: 1.15;
+    margin: 0 0 0.35rem;
+  }
+
+  .desc {
+    margin: 0;
+    font-size: 1rem;
+  }
+}
+
+.about-hero-photo {
+  flex: 0 0 210px;
+
+  figure {
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    width: 210px;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+}
+
+// The signature is black on white; blend it into the page in both themes
+.hero-signature {
+  display: block;
+  width: 130px;
+  height: auto;
+  margin: 0 0 0.75rem -4px;
+  mix-blend-mode: multiply;
+}
+
+html[data-theme="dark"] .hero-signature {
+  filter: invert(1);
+  mix-blend-mode: screen;
+}
+
+.hero-role {
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 0.15rem;
+}
+
+.hero-line {
+  font-size: 0.98rem;
+}
+
+.hero-muted {
+  color: var(--global-text-color-light);
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 1.05rem;
+  margin: 1.1rem 0 1rem;
+  font-size: 1.4rem;
+  line-height: 1;
+
+  a {
+    color: var(--global-text-color);
+    opacity: 0.65;
+    transition: opacity 0.15s, color 0.15s;
+
+    &:hover {
+      opacity: 1;
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+}
+
+// Hugging Face has no icon-font glyph; a mask keeps it the same color as the other icons
+.hf-icon {
+  display: inline-block;
+  width: 1.45rem;
+  height: 1.35rem;
+  vertical-align: -3px;
+  background-color: currentColor;
+  -webkit-mask: url("/assets/img/huggingface-mask.png") center / contain no-repeat;
+  mask: url("/assets/img/huggingface-mask.png") center / contain no-repeat;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+
+  span {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    padding: 0.15rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid var(--global-divider-color);
+    color: var(--global-text-color-light);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .about-hero {
+    flex-direction: column-reverse;
+    gap: 1.1rem;
+
+    .post-title {
+      font-size: 2rem;
+    }
+  }
+
+  .about-hero-photo {
+    flex-basis: auto;
+
+    img {
+      width: 150px;
+    }
+  }
+}
+
+// Home page section headings, matching the Services and Awards pages
+.about-section-title {
+  position: relative;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1.1rem;
+  padding-bottom: 0.55rem;
+
+  &:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--global-theme-color);
+  }
+
+  a {
+    text-decoration: none !important;
+  }
+}
+
+// Home page news list: one-line muted dates
+.news table th[scope="row"] {
+  white-space: nowrap;
+  width: 8.5rem !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  padding-left: 0;
+}
