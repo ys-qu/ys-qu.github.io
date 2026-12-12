@@ -1,0 +1,19 @@
+{% comment %}
+  Thumbnail for the news page. The build generates a 480px WebP next to every
+  JPG/PNG in assets/img (see imagemagick in _config.yml); use it instead of the
+  full-size photo, and fall back to the original if it is missing.
+{% endcomment %}
+{% assign thumb_base = include.src | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.JPG' | remove: '.JPEG' | remove: '.PNG' %}
+<picture>
+  {% if site.imagemagick.enabled and thumb_base != include.src %}
+    <source srcset="{{ thumb_base | append: '-480.webp' | relative_url }}" type="image/webp">
+  {% endif %}
+  <img
+    class="news-visual__image"
+    src="{{ include.src | relative_url }}"
+    alt="{{ include.alt }}"
+    loading="lazy"
+    style="width: 180px; height: 135px; max-width: 100%;"
+    onerror="this.onerror=null; var s = this.parentNode.querySelector('source'); if (s) s.remove();"
+  >
+</picture>

@@ -60,6 +60,7 @@
 }
 
 .news-visual__image {
+  display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;

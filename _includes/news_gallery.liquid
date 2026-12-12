@@ -27,24 +27,14 @@
             style="grid-template-columns: repeat(auto-fit, minmax(140px, 180px));"
           >
             {% for preview in item.preview_images limit: 4 %}
-              <img
-                class="news-visual__image"
-                src="{{ preview.src | relative_url }}"
-                alt="{{ preview.alt | default: item.title | strip_html | escape }}"
-                loading="lazy"
-                style="width: 180px; height: 135px; max-width: 100%;"
-              >
+              {% capture thumb_alt %}{{ preview.alt | default: item.title | strip_html | escape }}{% endcapture %}
+              {% include news_thumb.liquid src=preview.src alt=thumb_alt %}
             {% endfor %}
           </div>
         {% elsif item.image %}
           <div class="news-visual__images news-visual__images--single" style="grid-template-columns: minmax(0, 180px);">
-            <img
-              class="news-visual__image"
-              src="{{ item.image | relative_url }}"
-              alt="{{ item.image_alt | default: item.title | strip_html | escape }}"
-              loading="lazy"
-              style="width: 180px; height: 135px; max-width: 100%;"
-            >
+            {% capture thumb_alt %}{{ item.image_alt | default: item.title | strip_html | escape }}{% endcapture %}
+            {% include news_thumb.liquid src=item.image alt=thumb_alt %}
           </div>
         {% endif %}
       </article>

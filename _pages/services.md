@@ -250,7 +250,7 @@ h5:hover {
     <div class="talk-images">
       <div class="row">
         <div class="col-md-6">
-          <img class="img-fluid rounded z-depth-1" src="/assets/img/StarkHacks-Judge-Certificate.png" style="height: 350px; object-fit: contain;" loading="lazy" alt="StarkHacks Judge Certificate">
+          <img class="img-fluid rounded z-depth-1" src="/assets/img/StarkHacks-Judge-Certificate.jpg" style="height: 350px; object-fit: contain;" loading="lazy" alt="StarkHacks Judge Certificate">
           <p style="text-align: center; margin-top: 10px; color: var(--global-text-color-light); font-size: 0.9em;">
             Certificate of Appreciation
           </p>
