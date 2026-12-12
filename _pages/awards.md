@@ -14,7 +14,7 @@ nav_order: 6
   left: 40px;
   top: 50%;
   transform: translateY(-50%);
-  background-color: white;
+  background-color: var(--global-bg-color);
   padding: 15px;
   border-radius: 12px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
@@ -42,7 +42,7 @@ nav_order: 6
 
 .year-nav a.active {
   background-color: var(--global-theme-color);
-  color: white;
+  color: var(--global-hover-text-color);
   font-weight: 500;
 }
 
@@ -180,18 +180,18 @@ h5 {
   border-left: none;
   position: relative;
   display: inline-block;
-  background: linear-gradient(120deg, rgba(33, 150, 243, 0.12), rgba(3, 169, 244, 0.05));
+  background: linear-gradient(120deg, rgba(var(--global-theme-color-rgb), 0.12), rgba(var(--global-theme-color-rgb), 0.05));
   padding: 5px 12px;
   border-radius: 8px;
-  border: 1px solid rgba(33, 150, 243, 0.15);
-  box-shadow: 0 2px 4px rgba(33, 150, 243, 0.05);
+  border: 1px solid rgba(var(--global-theme-color-rgb), 0.15);
+  box-shadow: 0 2px 4px rgba(var(--global-theme-color-rgb), 0.05);
   transition: all 0.3s ease;
 }
 
 h5:hover {
   transform: translateY(-1px);
-  box-shadow: 0 4px 8px rgba(33, 150, 243, 0.1);
-  background: linear-gradient(120deg, rgba(33, 150, 243, 0.18), rgba(3, 169, 244, 0.08));
+  box-shadow: 0 4px 8px rgba(var(--global-theme-color-rgb), 0.1);
+  background: linear-gradient(120deg, rgba(var(--global-theme-color-rgb), 0.18), rgba(var(--global-theme-color-rgb), 0.08));
 }
 
 /* 强调文本 */
@@ -227,9 +227,9 @@ h5:hover {
   border-radius: 12px;
   font-weight: 500;
   vertical-align: middle;
-  background-color: rgba(156, 39, 176, 0.1);
-  color: rgba(156, 39, 176, 0.8);
-  border: 1px solid rgba(156, 39, 176, 0.2);
+  background-color: rgba(var(--global-theme-color-rgb), 0.1);
+  color: var(--global-theme-color);
+  border: 1px solid rgba(var(--global-theme-color-rgb), 0.2);
 }
 
 /* 证书链接样式 */

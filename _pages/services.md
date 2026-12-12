@@ -100,18 +100,18 @@ h5 {
   border-left: none;
   position: relative;
   display: inline-block;
-  background: linear-gradient(120deg, rgba(33, 150, 243, 0.12), rgba(3, 169, 244, 0.05));
+  background: linear-gradient(120deg, rgba(var(--global-theme-color-rgb), 0.12), rgba(var(--global-theme-color-rgb), 0.05));
   padding: 5px 12px;
   border-radius: 8px;
-  border: 1px solid rgba(33, 150, 243, 0.15);
-  box-shadow: 0 2px 4px rgba(33, 150, 243, 0.05);
+  border: 1px solid rgba(var(--global-theme-color-rgb), 0.15);
+  box-shadow: 0 2px 4px rgba(var(--global-theme-color-rgb), 0.05);
   transition: all 0.3s ease;
 }
 
 h5:hover {
   transform: translateY(-1px);
-  box-shadow: 0 4px 8px rgba(33, 150, 243, 0.1);
-  background: linear-gradient(120deg, rgba(33, 150, 243, 0.18), rgba(3, 169, 244, 0.08));
+  box-shadow: 0 4px 8px rgba(var(--global-theme-color-rgb), 0.1);
+  background: linear-gradient(120deg, rgba(var(--global-theme-color-rgb), 0.18), rgba(var(--global-theme-color-rgb), 0.08));
 }
 
 /* Image customization variables */
@@ -166,15 +166,15 @@ h5:hover {
 }
 
 .reviewer {
-  background-color: rgba(33, 150, 243, 0.1);
-  color: rgba(33, 150, 243, 0.8);
-  border: 1px solid rgba(33, 150, 243, 0.2);
+  background-color: rgba(var(--global-theme-color-rgb), 0.1);
+  color: var(--global-theme-color);
+  border: 1px solid rgba(var(--global-theme-color-rgb), 0.2);
 }
 
 .member {
-  background-color: rgba(76, 175, 80, 0.1);
-  color: rgba(76, 175, 80, 0.8);
-  border: 1px solid rgba(76, 175, 80, 0.2);
+  background-color: rgba(var(--global-theme-color-rgb), 0.1);
+  color: var(--global-theme-color);
+  border: 1px solid rgba(var(--global-theme-color-rgb), 0.2);
 }
 
 /* 响应式调整 */

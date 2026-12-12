@@ -15,7 +15,7 @@ nav_order: 4
   left: 40px;
   top: 50%;
   transform: translateY(-50%);
-  background-color: white;
+  background-color: var(--global-bg-color);
   padding: 15px;
   border-radius: 12px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
@@ -43,7 +43,7 @@ nav_order: 4
 
 .year-nav a.active {
   background-color: var(--global-theme-color);
-  color: white;
+  color: var(--global-hover-text-color);
   font-weight: 500;
 }
 

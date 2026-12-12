@@ -7,7 +7,7 @@ nav_order: 6
 ---
 
 <div class="teaching-card d-flex align-items-center mb-4 p-4 rounded"
-     style="background:#faf5ff; border-left:5px solid #a855f7; box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+     style="background:rgba(var(--global-theme-color-rgb),0.08); border-left:5px solid var(--global-theme-color); box-shadow:0 2px 8px rgba(0,0,0,0.08);">
   
   <!-- 左边图片 -->
   <div style="flex:0 0 260px;">
@@ -25,9 +25,9 @@ nav_order: 6
     <div style="margin:0.7rem 0 0.8rem 0;">
       <span style="
         display:inline-block;
-        background:#ede9fe;
-        color:#6b21a8;
-        border:1px solid #d8b4fe;
+        background:rgba(var(--global-theme-color-rgb),0.15);
+        color:var(--global-text-color);
+        border:1px solid var(--global-theme-color);
         border-radius:999px;
         padding:6px 14px;
         font-size:0.95rem;
@@ -37,18 +37,18 @@ nav_order: 6
       </span>
     </div>
 
-    <p style="margin:0.2rem 0; color:#a855f7; font-weight:600; font-size:1.05rem;">
+    <p style="margin:0.2rem 0; color:var(--global-theme-color); font-weight:600; font-size:1.05rem;">
       Fall 2024, Fall 2025, Spring 2026 <em>(Teaching Assistant)</em>
     </p>
 
-    <p style="margin:0; color:#444;">
+    <p style="margin:0; color:var(--global-text-color);">
       Instructor: Professor Samuel Labi
     </p>
-    <p style="margin:0.1rem 0 0 0; color:#666; font-size:0.95rem;">
+    <p style="margin:0.1rem 0 0 0; color:var(--global-text-color-light); font-size:0.95rem;">
       Department of Civil and Construction Engineering, Purdue University
     </p>
 
-    <p style="margin-top:1rem; font-size:0.98rem; line-height:1.75; color:#333;">
+    <p style="margin-top:1rem; font-size:0.98rem; line-height:1.75; color:var(--global-text-color);">
       Assisted in delivering course content focused on systems design principles in civil engineering.
       Responsibilities included conducting tutorial sessions, helping students with design projects,
       grading assignments, and providing individualized support to enhance students’ understanding of key concepts.
@@ -57,7 +57,7 @@ nav_order: 6
 </div>
 
 <div class="teaching-card d-flex align-items-center mb-4 p-4 rounded"
-     style="background:#faf5ff; border-left:5px solid #a855f7; box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+     style="background:rgba(var(--global-theme-color-rgb),0.08); border-left:5px solid var(--global-theme-color); box-shadow:0 2px 8px rgba(0,0,0,0.08);">
 
   <!-- Course image -->
   <div style="flex:0 0 260px;">
@@ -71,18 +71,18 @@ nav_order: 6
       CE 46300: Highway Transportation Characteristics
     </h4>
 
-    <p style="margin:0.7rem 0 0.2rem 0; color:#a855f7; font-weight:600; font-size:1.05rem;">
+    <p style="margin:0.7rem 0 0.2rem 0; color:var(--global-theme-color); font-weight:600; font-size:1.05rem;">
       Fall 2026 <em>(Teaching Assistant)</em>
     </p>
 
-    <p style="margin:0; color:#444;">
+    <p style="margin:0; color:var(--global-text-color);">
       Instructor: Professor Andrew Tarko
     </p>
-    <p style="margin:0.1rem 0 0 0; color:#666; font-size:0.95rem;">
+    <p style="margin:0.1rem 0 0 0; color:var(--global-text-color-light); font-size:0.95rem;">
       Department of Civil and Construction Engineering, Purdue University
     </p>
 
-    <p style="margin-top:1rem; font-size:0.98rem; line-height:1.75; color:#333;">
+    <p style="margin-top:1rem; font-size:0.98rem; line-height:1.75; color:var(--global-text-color);">
       Assisted in teaching the fundamentals of highway transportation and traffic engineering, including traffic-flow
       relationships, capacity and level-of-service analysis, queueing, traffic studies, and highway safety. Supported
       students as they applied analytical and computational methods to identify transportation problems and evaluate
