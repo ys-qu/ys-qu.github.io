@@ -9,6 +9,8 @@ image_fit: cover
 preview_images:
   - src: /assets/img/news/2025/uiuc/poster.jpg
     alt: Presenting a poster at MWCGT in UIUC
+  - src: /assets/img/news/2025/uiuc/poster_.png
+    alt: VL-SAFE poster at MWCGT
   - src: /assets/img/news/2025/uiuc/campus.jpg
     alt: UIUC campus during MWCGT
 selected: true
@@ -22,6 +24,11 @@ I attended the 11th Midwest Workshop on Control and Game Theory (MWCGT) in UIUC 
   <div style="text-align: center;">
     <img src="/assets/img/news/2025/uiuc/poster.jpg" alt="Me and Poster" style="width: 70%; border-radius: 10px;">
     <p style="margin-top: 10px;"><strong>Me and Poster.</strong></p>
+  </div>
+
+  <div style="text-align: center;">
+    <img src="/assets/img/news/2025/uiuc/poster_.png" alt="Poster" style="width: 70%; border-radius: 10px;">
+    <p style="margin-top: 10px;"><strong>Poster.</strong></p>
   </div>
 
   <!-- Badge -->

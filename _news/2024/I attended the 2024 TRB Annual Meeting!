@@ -18,7 +18,7 @@ preview_images:
 selected: true
 ---
 
-I attended the 2024 TRB Annual Meeting and presented my work on spatiotemporal data mining!
+I attended the 2024 TRB Annual Meeting and presented my work "TSS-FuseNet: a temporal-spatial-semantic fusion CNN-GRU-GCN network for area-wide long-term traffic forecasting"!
 
 <div style="display: flex; flex-direction: column; gap: 20px;">
 
@@ -30,6 +30,11 @@ I attended the 2024 TRB Annual Meeting and presented my work on spatiotemporal d
   <div style="text-align: center;">
     <img src="/assets/img/news/2024/trb/trb-2.jpg" alt="trb-2" style="width: 70%; border-radius: 10px;">
     <p style="margin-top: 10px;"><strong>Poster</strong></p>
+  </div>
+
+  <div style="text-align: center;">
+    <img src="/assets/img/news/2024/trb/poster.png" alt="Poster" style="width: 70%; border-radius: 10px;">
+    <p style="margin-top: 10px;"><strong>Poster.</strong></p>
   </div>
 
   <div style="text-align: center;">

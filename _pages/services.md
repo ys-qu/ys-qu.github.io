@@ -199,6 +199,7 @@ h5:hover {
     <li>Transportation Research Part C: Emerging Technologies</li>
     <li>Transportation Research Part E: Logistics and Transportation Review</li>
     <li>Transportation Research Part F: Traffic Psychology and Behaviour</li>
+    <li>IEEE Transactions on Intelligent Transportation Systems</li>
     <li>Transportation Engineering</li>
     <li>Knowledge-Based Systems</li>
     <li>Information Processing and Management</li>
