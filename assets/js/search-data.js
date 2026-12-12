@@ -105,11 +105,6 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/I-visited-Google!/";
-            },},{id: "news-i-gave-a-talk-to-the-li-auto-autonomous-driving-team",
-          title: '🎤 I gave a talk to the Li Auto Autonomous Driving Team!',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/I-gave-a-talk-to-the-Li-Auto-Autonomous-Driving-Team!/";
             },},{id: "news-i-attended-the-11th-midwest-workshop-on-control-and-game-theory-mwcgt-in-uiuc",
           title: '👏 I attended the 11th Midwest Workshop on Control and Game Theory (MWCGT)...',
           description: "",
