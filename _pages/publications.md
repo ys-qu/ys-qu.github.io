@@ -42,8 +42,8 @@ nav_order: 4
 }
 
 .year-nav a.active {
-  background-color: var(--global-theme-color);
-  color: var(--global-hover-text-color);
+  background-color: rgba(var(--global-theme-color-rgb), 0.14);
+  color: var(--global-theme-color);
   font-weight: 500;
 }
 

@@ -9,12 +9,12 @@
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #{$black-color};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purdue-aged};
+  --global-theme-color: #{$academic-blue};
   --global-theme-color-rgb:
-    #{color.channel($purdue-aged, "red", $space: rgb)},
-    #{color.channel($purdue-aged, "green", $space: rgb)},
-    #{color.channel($purdue-aged, "blue", $space: rgb)};
-  --global-hover-color: #{$purdue-aged};
+    #{color.channel($academic-blue, "red", $space: rgb)},
+    #{color.channel($academic-blue, "green", $space: rgb)},
+    #{color.channel($academic-blue, "blue", $space: rgb)};
+  --global-hover-color: #{$academic-blue};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-dark};
   --global-footer-text-color: #{$grey-color-light};
@@ -84,12 +84,12 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purdue-gold};
+  --global-theme-color: #{$academic-blue-light};
   --global-theme-color-rgb:
-    #{color.channel($purdue-gold, "red", $space: rgb)},
-    #{color.channel($purdue-gold, "green", $space: rgb)},
-    #{color.channel($purdue-gold, "blue", $space: rgb)};
-  --global-hover-color: #{$purdue-gold};
+    #{color.channel($academic-blue-light, "red", $space: rgb)},
+    #{color.channel($academic-blue-light, "green", $space: rgb)},
+    #{color.channel($academic-blue-light, "blue", $space: rgb)};
+  --global-hover-color: #{$academic-blue-light};
   --global-hover-text-color: #{$black-color};
   --global-footer-bg-color: #{$grey-color-light};
   --global-footer-text-color: #{$grey-color-dark};
