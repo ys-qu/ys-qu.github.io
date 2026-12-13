@@ -8,6 +8,8 @@ on:
     paths:
       - "assets/**"
       - "_news/**"
+      - "_plugins/**"
+      - "_sass/**"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -36,6 +38,8 @@ on:
     paths:
       - "assets/**"
       - "_news/**"
+      - "_plugins/**"
+      - "_sass/**"
       - "**.bib"
       - "**.html"
       - "**.js"
