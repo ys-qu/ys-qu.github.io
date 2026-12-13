@@ -261,3 +261,36 @@ html[data-theme="dark"] .hero-signature {
   color: var(--global-text-color-light);
   padding-left: 0;
 }
+
+// The smaller date sits on the same baseline as its title.
+.news table th[scope="row"],
+.news table td {
+  vertical-align: baseline;
+}
+
+// News (date | title) and publications (badge + preview | details) share one
+// grid: both text columns start at the same x and run to the full width.
+// 155px is the old 2/12 column, so previews stay 125px wide. Below 576px the
+// publication columns stack, so the news table keeps its narrower date column.
+$list-label-width: 155px;
+
+@media (min-width: 576px) {
+  .news table th[scope="row"] {
+    width: $list-label-width !important;
+  }
+
+  .news table td {
+    padding-left: 0;
+  }
+
+  .publications ol.bibliography li .row > .col-sm-2.abbr {
+    flex: 0 0 $list-label-width;
+    max-width: $list-label-width;
+  }
+
+  .publications ol.bibliography li .row > .col-sm-8 {
+    flex: 1 1 0;
+    max-width: none;
+    min-width: 0;
+  }
+}
