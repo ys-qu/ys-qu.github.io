@@ -196,6 +196,7 @@ h5:hover {
 <div class="services-container">
   <h5 style="text-align: left;">Journal Reviewer</h5>
   <ul class="services-list academic-services">
+    <li>Nature Communications</li>
     <li>Transportation Research Part C: Emerging Technologies</li>
     <li>Transportation Research Part E: Logistics and Transportation Review</li>
     <li>Transportation Research Part F: Traffic Psychology and Behaviour</li>
@@ -206,6 +207,7 @@ h5:hover {
     <li>Pattern Recognition</li>
     <li>Simulation Modelling Practice and Theory</li>
     <li>Array</li>
+    <li>The Egyptian Journal of Remote Sensing and Space Sciences</li>
     <li>Engineering Applications of Artificial Intelligence</li>
     <li>Swarm and Evolutionary Computation</li>
     <li>Expert Systems With Applications</li>
