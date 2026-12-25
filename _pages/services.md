@@ -208,6 +208,7 @@ h5:hover {
     <li>Simulation Modelling Practice and Theory</li>
     <li>Array</li>
     <li>The Egyptian Journal of Remote Sensing and Space Sciences</li>
+    <li>Computers and Electrical Engineering</li>
     <li>Engineering Applications of Artificial Intelligence</li>
     <li>Swarm and Evolutionary Computation</li>
     <li>Expert Systems With Applications</li>
